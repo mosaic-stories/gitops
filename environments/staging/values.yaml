@@ -2,7 +2,7 @@
 # Updated automatically by GitHub Actions on merge to develop
 
 global:
-  imageTag: "staging-e399d2f"
+  imageTag: "staging-ff4c9f3"
   domain: "stage.mosaiclife.me"
   environment: staging
 web:

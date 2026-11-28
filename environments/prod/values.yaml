@@ -1,5 +1,5 @@
 global:
-  imageTag: prod-80d2e05
+  imageTag: prod-247cd93
   environment: prod
 web:
   replicaCount: 1

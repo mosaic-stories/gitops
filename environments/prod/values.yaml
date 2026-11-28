@@ -81,32 +81,6 @@ coreApi:
     # Graph augmentation disabled ahead of Neptune retirement (lean-runtime-ecs-migration)
     - name: GRAPH_AUGMENTATION_ENABLED
       value: "false"
-    # Neptune Graph Database Configuration
-    - name: NEPTUNE_HOST
-      valueFrom:
-        secretKeyRef:
-          name: neptune-connection
-          key: host
-    - name: NEPTUNE_PORT
-      valueFrom:
-        secretKeyRef:
-          name: neptune-connection
-          key: port
-    - name: NEPTUNE_REGION
-      valueFrom:
-        secretKeyRef:
-          name: neptune-connection
-          key: region
-    - name: NEPTUNE_IAM_AUTH
-      valueFrom:
-        secretKeyRef:
-          name: neptune-connection
-          key: iam_auth
-    - name: NEPTUNE_ENV_PREFIX
-      valueFrom:
-        secretKeyRef:
-          name: neptune-connection
-          key: env_prefix
     # LiteLLM AI Proxy
     - name: LITELLM_BASE_URL
       value: "http://litellm.aiservices.svc.cluster.local:4000"
@@ -117,7 +91,9 @@ coreApi:
 externalSecrets:
   session:
     secretKey: "mosaic/prod/session/secret-key"
+  # Neptune retired 2026-11-28 (lean-runtime-ecs-migration). Blank disables the
+  # ExternalSecret; the chart default would otherwise point at the deleted secret.
   neptune:
-    secretKey: "mosaic/prod/neptune/connection"
+    secretKey: ""
   litellm:
     secretKey: "mosaic/prod/litellm/api-key"

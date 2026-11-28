@@ -1,3 +1,5 @@
+> **DORMANT (2026-11-28):** Production moved from EKS to ECS Fargate on 2026-11-28. This repository and ArgoCD are not in use and nothing here deploys to production. It is kept only for a possible return to EKS; see `infra/EKS-RETURN.md` in [mosaic-life](https://github.com/mosaic-stories/mosaic-life/blob/develop/infra/EKS-RETURN.md).
+
 # Mosaic Life GitOps Repository
 
 This repository contains **environment-specific configuration values** for Mosaic Life deployments.

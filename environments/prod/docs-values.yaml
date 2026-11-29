@@ -1,5 +1,5 @@
 image:
-  tag: "prod-d9117f2"
+  tag: "prod-86effd9"
 replicaCount: 0
 podDisruptionBudget:
   enabled: false
